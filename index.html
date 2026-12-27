@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>4Z4KX</title>
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192_v3.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-180_v3.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="4Z4KX">
+<style>
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100dvh; background: #fff; color: #111; font: 400 1.15rem/1.5 Heebo, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; display: grid; place-items: center; padding: 1.5rem 1.25rem; }
+main { width: 100%; max-width: 420px; text-align: center; }
+img { width: 132px; height: 132px; }
+h1 { font-size: 1.6rem; font-weight: 600; margin: 1.2rem 0 .3rem; }
+p { color: #555; }
+form { margin-top: 1.4rem; }
+input { width: 100%; height: 72px; border: 1.5px solid #cfcfca; background: #fff; color: #111; font: inherit; font-size: 1.75rem; letter-spacing: .08em; text-align: center; direction: ltr; }
+input:focus { outline: 2px solid #111; outline-offset: 1px; border-color: #111; }
+form button { min-width: 0; height: 58px; padding: 0 1.6rem; margin-top: .8rem; border: 0; background: #111; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+form button[disabled] { opacity: .55; }
+#msg { min-height: 3.2em; margin-top: .9rem; color: #111; font-weight: 500; }
+#langs { display: flex; justify-content: center; gap: .5rem; margin-top: 1rem; }
+#langs button { min-width: 56px; height: 48px; border: 1px solid #ddd; background: #fff; color: #111; font: inherit; font-size: 1rem; cursor: pointer; }
+#langs button[aria-pressed="true"] { border-color: #111; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <img src="icon-512_v3.png" alt="4Z4KX">
+  <h1 id="title"></h1>
+  <p id="sub"></p>
+  <form id="form">
+    <input id="code" type="text" inputmode="numeric" autocomplete="off" maxlength="20" aria-labelledby="title">
+    <button id="go" type="submit"></button>
+  </form>
+  <p id="msg" role="status"></p>
+  <div id="langs"><button data-l="he">עב</button><button data-l="en">EN</button><button data-l="ru">RU</button><button data-l="lt">LT</button></div>
+</main>
+<script src="gate.js"></script>
+</body>
+</html>
